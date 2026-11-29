@@ -1,0 +1,29 @@
+# Python and Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# C++ / CMake Builds
+build/
+*.o
+*.so
+
+# RL / ML Logs & Checkpoints
+wandb/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# CAD Temp Files (SolidWorks / ANSYS)
+~$*.SLD*
+*.SLD*.tmp
+*.wbpj.bak
+
+# OS / Editor
+.DS_Store
+.vscode/
